@@ -1,0 +1,5 @@
+digraph A {
+ graph [rankdir=TB,pad=.2,bgcolor="white",nodesep=.35,ranksep=.5]; node [shape=box,style="rounded,filled",color="#24776d",fillcolor="#edf8f4",fontname="DejaVu Sans",fontsize=11,margin=".18,.12"]; edge [fontname="DejaVu Sans",fontsize=10,color="#526b67"];
+ browser[label="Frontend HTML / CSS / JavaScript"]; swagger[label="Swagger UI / OpenAPI"]; api[label="ASP.NET Core .NET 10\nREST Minimal API + xác thực cookie"]; data[label="ADO.NET\nTham số hóa SQL / transaction"]; model[label="PriceModel.cs\nRidge Regression + KNN"]; db[label="Database 20 bảng\nSQLite mặc định / SQL Server tùy chọn",shape=cylinder];
+ {rank=same; browser;swagger} browser->api[label="Fetch JSON / HTTP"];swagger->api[label="Thử API"];api->data;api->model;model->data[label="Đọc mẫu"];data->db;
+}

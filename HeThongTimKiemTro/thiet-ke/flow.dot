@@ -1,0 +1,5 @@
+digraph F {
+ graph [rankdir=TB, bgcolor="white",pad=.2,nodesep=.3,ranksep=.3]; node [shape=box,style="rounded,filled",fillcolor="#edf8f4",color="#24776d",fontname="DejaVu Sans",fontsize=10]; edge [color="#526b67",fontname="DejaVu Sans",fontsize=9];
+ p[label="Chủ trọ tạo phòng, đăng tin"]; a[label="Admin kiểm duyệt"]; q[label="Người thuê vào hàng đợi"]; n[label="Chủ trọ thông báo người đầu"]; d[label="Đặt cọc, thanh toán mô phỏng"]; l[label="Chủ trọ xác nhận tạo lượt thuê"]; in[label="Biên bản nhận phòng"]; out[label="Biên bản trả phòng"]; h[label="Có hư hỏng?",shape=diamond]; c[label="Đề xuất / phản hồi bồi thường"]; r[label="Đánh giá phòng"];
+ p->a->q->n->d->l->in->out->h;h->c[label="Có"];h->r[label="Không"];c->r;
+}

@@ -1,0 +1,10 @@
+digraph UC {
+ graph [rankdir=LR,bgcolor="white",pad=.25,nodesep=.28,ranksep=.65,fontname="DejaVu Sans"];
+ node [fontname="DejaVu Sans",fontsize=11,style=filled,fillcolor="#edf8f4",color="#24776d"];
+ edge [color="#526b67",arrowhead=none];
+ guest [shape=box,label="Khách"]; tenant [shape=box,label="Người thuê"]; owner [shape=box,label="Chủ trọ"]; admin [shape=box,label="Quản trị"];
+ subgraph cluster_system { label="DaNangHome"; fontname="DejaVu Sans"; color="#95b5ae";
+ node [shape=ellipse]; search[label="Tìm / lọc phòng"]; auth[label="Đăng ký / đăng nhập"]; ml[label="Dự đoán giá ML"]; fav[label="Yêu thích"]; queue[label="Hàng đợi / đặt cọc"]; lease[label="Theo dõi thuê / đánh giá"]; room[label="Quản lý phòng / vật dụng"]; post[label="Đăng / gỡ bài"]; handover[label="Xác nhận thuê / bàn giao"]; comp[label="Đề xuất / phản hồi bồi thường"]; moderation[label="Kiểm duyệt / tài khoản"]; catalog[label="Danh mục / thống kê"]; train[label="Huấn luyện lại"];
+ }
+ guest->search;guest->auth;guest->ml;tenant->fav;tenant->queue;tenant->lease;tenant->comp;owner->room;owner->post;owner->queue;owner->handover;owner->comp;admin->moderation;admin->catalog;admin->train;
+}

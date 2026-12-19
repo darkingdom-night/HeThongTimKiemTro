@@ -1,0 +1,26 @@
+{
+  "train": {
+    "greeting": ["xin chào", "chào bạn", "hello", "hi bot", "chào chatbot", "chào trợ lý", "alo bạn ơi", "chào buổi sáng", "xin chào trợ lý tìm trọ", "hi chào bạn"],
+    "search": ["tìm phòng trọ", "cho mình tìm trọ giá rẻ", "tìm phòng ở sơn trà", "phòng cho thuê dưới 3 triệu", "có phòng nào còn trống không", "tìm studio hải châu giá 2 triệu", "muốn thuê căn hộ mini", "gợi ý phòng diện tích 20 mét vuông", "tìm phòng có wifi điều hòa", "liệt kê phòng phù hợp ngân sách", "phòng trọ liên chiểu", "tìm nhà trọ ở đà nẵng", "xem danh sách phòng còn trống", "tìm phòng dưới 2500k"],
+    "estimate": ["dự đoán giá thuê phòng", "ước tính giá phòng bằng học máy", "ước lượng giá thuê studio", "giá dự báo cho phòng diện tích 25m2", "dự đoán phòng 30m2 hải châu", "giá tham khảo theo mô hình knn", "tính giá thuê dự kiến", "mô hình ridge regression dự báo giá", "phòng này giá thuê hợp lý bao nhiêu", "ước tính tiền thuê bao nhiêu", "dự báo giá trung bình phòng trọ", "ước tính giá theo diện tích"],
+    "queue": ["đăng ký hàng đợi như thế nào", "cách vào hàng chờ", "rời hàng đợi", "chủ trọ thông báo hàng đợi", "tại sao phải xếp hàng", "xem vị trí hàng đợi ở đâu", "bao giờ đến lượt thuê", "chờ phòng trống", "đăng ký giữ lượt", "hủy đăng ký hàng chờ"],
+    "deposit": ["đặt cọc như thế nào", "cách thanh toán tiền cọc", "hủy đặt cọc được không", "tiền cọc bao nhiêu", "đã chuyển khoản đặt cọc", "cọc phòng ở đâu", "chủ trọ xác nhận cọc", "thanh toán giả lập", "đặt cọc giữ phòng", "bấm thanh toán cọc", "muốn hủy tiền cọc", "đặt cọc có mất tiền thật không"],
+    "handover": ["bàn giao phòng như thế nào", "lập biên bản bàn giao", "trả phòng khi hết thuê", "kiểm kê vật dụng phòng", "xem biên bản nhận phòng", "bồi thường đồ bị hỏng", "phản hồi bồi thường", "vật dụng hư hỏng khi trả phòng", "chủ trọ yêu cầu bồi thường", "nhận phòng ký biên bản"],
+    "account": ["đăng nhập tài khoản", "đăng ký tài khoản mới", "tạo tài khoản người thuê", "quên mật khẩu", "đổi mật khẩu", "đăng xuất khỏi hệ thống", "không đăng nhập được", "lỗi tài khoản", "tài khoản bị khóa", "đăng ký làm chủ trọ"],
+    "posting": ["đăng tin cho thuê phòng", "chủ trọ thêm phòng mới", "cách sửa bài đăng", "admin kiểm duyệt tin", "bài đăng chờ duyệt", "thêm vật dụng vào phòng", "gỡ tin cho thuê", "quản lý phòng trọ của mình", "đăng bài giới thiệu phòng", "tạo tin phòng cho thuê"],
+    "review": ["đánh giá phòng trọ", "viết đánh giá sau khi thuê", "cho phòng mấy sao", "chấm điểm phòng", "xem đánh giá của người thuê", "bình luận trải nghiệm thuê", "gửi nhận xét chủ trọ", "sửa đánh giá phòng", "bao giờ được đánh giá", "đánh giá sao ở đâu"],
+    "thanks": ["cảm ơn", "cảm ơn bạn", "thank you", "thanks", "cám ơn trợ lý", "cảm ơn chatbot nhiều", "rất hữu ích cảm ơn", "tuyệt vời cảm ơn", "ok cảm ơn", "cảm ơn đã hỗ trợ"]
+  },
+  "test": {
+    "greeting": ["chào bạn nhé", "hello trợ lý", "xin chào bot"],
+    "search": ["tìm giúp tôi phòng trọ ở thanh khê", "cần phòng giá dưới 2 triệu", "gợi ý studio còn trống", "tìm trọ có wifi"],
+    "estimate": ["ước tính giá thuê căn hộ mini", "dự báo giá phòng 24m2", "dự đoán tiền thuê theo diện tích"],
+    "queue": ["làm sao đăng ký hàng đợi", "kiểm tra vị trí hàng chờ", "hủy hàng đợi được không"],
+    "deposit": ["thanh toán cọc thế nào", "đặt cọc có an toàn không", "hủy cọc khi chưa thanh toán"],
+    "handover": ["xem biên bản trả phòng", "bồi thường tài sản hư hỏng", "kiểm kê đồ đạc lúc nhận phòng"],
+    "account": ["tạo tài khoản mới ở đâu", "tôi không thể đăng nhập", "đổi mật khẩu tài khoản"],
+    "posting": ["cách đăng bài cho thuê", "tin đăng chờ admin duyệt", "chủ trọ muốn thêm phòng"],
+    "review": ["đánh giá sao sau trả phòng", "gửi đánh giá cho phòng", "xem nhận xét người thuê"],
+    "thanks": ["cảm ơn nhiều nhé", "thank you bot", "cảm ơn đã tư vấn"]
+  }
+}
